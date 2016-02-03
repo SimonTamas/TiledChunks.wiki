@@ -1,9 +1,9 @@
-This is still alpha so keep that in mind.
+# This is still alpha so keep that in mind.
 
 
-# Creating a Map
+## Creating a Map
 
-var map = new TiledChunks.Map(this.game, new TiledChunks.MapData(mapWidth, mapHeight, viewWidth, viewHeightInTiles, chunkWidthInTiles, chunkHeight, tileWidth, tileHeight, tiledJSON, [
+new TiledChunks.Map(this.game, new TiledChunks.MapData(mapWidth, mapHeight, viewWidth, viewHeightInTiles, chunkWidthInTiles, chunkHeight, tileWidth, tileHeight, tiledJSON, [
                 new TiledChunks.LayerData("Map", -1),
                 new TiledChunks.LayerData("Scenery"),
                 new TiledChunks.LayerData("Collision",0,true,"Map")
@@ -13,6 +13,6 @@ var map = new TiledChunks.Map(this.game, new TiledChunks.MapData(mapWidth, mapHe
                 new TiledChunks.Tileset("scenery", "scenery-tiles"),
             ]));
 
-# Adding a sprite ( a player ) to the map
+## Adding a sprite ( a player ) to the map
 
 var map.AddToLayer(this.player, "Scenery", true);
