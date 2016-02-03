@@ -17,5 +17,6 @@
             ]));
 
 ## Adding a sprite ( a player ) to the map
-
+_The last paramater tells the map to enable collision for the sprite_
+_At the moment only ARCADE physics are available, and the sprite will check collision on every frame with tiles on the center chunk and it's 8 ajdacent chunks_
     map.AddToLayer(this.player, "Scenery", true);
