@@ -3,7 +3,7 @@
 
 ## Creating a Map
 
-var map = new TiledChunks.Map(this.game, new TiledChunks.MapData(mapWidth, mapHeight, viewWidth, viewHeightInTiles, chunkWidthInTiles, chunkHeight, tileWidth, tileHeight, tiledJSON, [
+    var map = new TiledChunks.Map(this.game, new TiledChunks.MapData(mapWidth, mapHeight, viewWidth, viewHeightInTiles, chunkWidthInTiles, chunkHeight, tileWidth, tileHeight, tiledJSON, [
                 new TiledChunks.LayerData("Map", -1),
                 new TiledChunks.LayerData("Scenery"),
                 new TiledChunks.LayerData("Collision",0,true,"Map")
