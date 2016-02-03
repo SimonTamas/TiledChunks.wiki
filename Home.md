@@ -15,4 +15,4 @@ var map = new TiledChunks.Map(this.game, new TiledChunks.MapData(mapWidth, mapHe
 
 ## Adding a sprite ( a player ) to the map
 
-map.AddToLayer(this.player, "Scenery", true);
+    map.AddToLayer(this.player, "Scenery", true);
