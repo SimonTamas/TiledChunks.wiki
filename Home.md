@@ -46,7 +46,7 @@ MAP_EVENT_ON_TRIGGER_LEAVE = 3;
 
 #### Trigger Example
 
-`this.map.AddListener(this.player.character, TiledChunks.Map.MAP_EVENT_ON_TRIGGER_ENTER, function (_trigger, _context) {`
+`this.map.AddListener(this.player, TiledChunks.Map.MAP_EVENT_ON_TRIGGER_ENTER, function (_trigger, _context) {`
                
 `}, context);`
 
