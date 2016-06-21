@@ -52,3 +52,13 @@ MAP_EVENT_ON_TRIGGER_LEAVE = 3;
 `this.map.AddListener(this.enemy, TiledChunks.Map.MAP_EVENT_ON_COLLISION, function (_other, _context) {`
          
 `}, context);`
+
+
+## Pathfinding
+
+TiledChunks comes with EasyStar.js in the box
+
+this.map.pathfinding.findPath(startColumn, startRow, endColumn, endRow, function (_path) {
+                    
+});
+this.map.pathfinding.calculate();
