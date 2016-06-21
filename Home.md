@@ -1,6 +1,3 @@
-# This is still alpha so keep that in mind.
-
-
 ## Creating a Map
 
     var map = new TiledChunks.Map(game, new TiledChunks.MapData(mapWidth, mapHeight, viewWidth, viewHeight, chunkRows, chunkColumns, tileWidth, tileHeight, tiledJSON, arrayOfLayerDatas, arrayOfTilesets));
