@@ -32,4 +32,6 @@
 A lazy collider will only check collision with the 8 adjacent tiles next to it.
 A pathfinding deadzone is good if you want something to avoid touching the tile.
 
+# Adding the player to the map
 map.AddToLayer(this.player, "Scenery", true);
+
