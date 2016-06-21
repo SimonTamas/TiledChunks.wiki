@@ -29,7 +29,7 @@
 
 ` map.AddToLayer(_sprite: Phaser.Sprite | Phaser.Group | Phaser.TileSprite, _layer: string, _isCollider: boolean, _isLazyCollider?: boolean, _isPathfindingDeadZone?: boolean)`
 
-_The last paramater tells the map to enable collision for the sprite_
-_At the moment only ARCADE physics are available, and the sprite will check collision on every frame with tiles on the center chunk and it's 8 ajdacent chunks_
+A lazy collider will only check collision with the 8 adjacent tiles next to it.
+A pathfinding deadzone is good if you want something to avoid touching the tile.
 
-    map.AddToLayer(this.player, "Scenery", true);
+map.AddToLayer(this.player, "Scenery", true);
