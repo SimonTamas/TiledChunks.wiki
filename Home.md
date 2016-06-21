@@ -35,3 +35,25 @@ A pathfinding deadzone is good if you want something to avoid touching the tile.
 #### Adding the player to the map
 map.AddToLayer(this.player, "Scenery", true);
 
+
+## Adding a listener to the map
+
+You can add event listener to the map: At the moment there are only 3:
+
+MAP_EVENT_ON_COLLISION = 1;
+MAP_EVENT_ON_TRIGGER_ENTER = 2;
+MAP_EVENT_ON_TRIGGER_LEAVE = 3;
+
+#### Trigger Example
+
+`this.map.AddListener(this.player.character, TiledChunks.Map.MAP_EVENT_ON_TRIGGER_ENTER, function (_trigger, _context) {`
+               
+            `}, context);`
+
+#### Collision Example
+
+
+           ` this.map.AddListener(this.enemy, TiledChunks.Map.MAP_EVENT_ON_COLLISION, function (_other, _context) {
+
+              
+            `}, context);`
