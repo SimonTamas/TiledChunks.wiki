@@ -58,7 +58,7 @@ MAP_EVENT_ON_TRIGGER_LEAVE = 3;
 
 TiledChunks comes with EasyStar.js in the box
 
-this.map.pathfinding.findPath(startColumn, startRow, endColumn, endRow, function (_path) {
+`this.map.pathfinding.findPath(startColumn, startRow, endColumn, endRow, function (_path) {`
                     
-});
-this.map.pathfinding.calculate();
+`});`
+`this.map.pathfinding.calculate();`
